@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Homemade+Apple&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+  margin: 0;
+  background-color: #d6e5ff;
+  font-family: 'Playfair Display', serif;
+  overflow-x: hidden;
+}
+
+#app {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+main {
+  padding: 0 10vw;
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 0 5vw;
+  }
+}

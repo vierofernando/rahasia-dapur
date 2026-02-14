@@ -1,0 +1,57 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+}
+
+#login {
+  background-color: #fff2d5;
+  padding: 2em;
+  border: 2px dashed black;
+  border-radius: 8px;
+}
+
+#login h1 {
+  font-family: 'Homemade Apple';
+  font-size: 2em;
+  margin-top: -0.25em;
+  color: #ef3240;
+  user-select: none;
+}
+
+#login #data {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+#login #directs {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#login #directs #other {
+  padding-right: 3em;
+  user-select: none;
+}
+
+#login #directs #other a {
+  font-weight: bold;
+  text-decoration: underline;
+  color: #ef3240;
+}
+
+@media (max-width: 500px) {
+  #login #directs #other {
+    padding-right: 1.5em;
+  }
+}

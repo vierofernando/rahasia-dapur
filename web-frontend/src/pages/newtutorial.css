@@ -1,0 +1,87 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+}
+
+#new-tutorial {
+  margin: 2em 0;
+  background-color: #fff2d5;
+  padding: 2em;
+  border: 2px dashed black;
+  border-radius: 8px;
+}
+
+#new-tutorial h1,
+#new-tutorial #forms form h2 {
+  font-family: 'Homemade Apple';
+  font-size: 2em;
+  margin-top: -0.25em;
+  color: #ef3240;
+  user-select: none;
+  margin: 0;
+}
+
+#new-tutorial h1 {
+  font-size: 2em;
+}
+
+#new-tutorial #forms {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25em;
+}
+
+#new-tutorial #forms form h2 {
+  font-size: 1.5em;
+}
+
+#new-tutorial #forms form #data {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+#new-tutorial #forms form #addition {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2em;
+}
+
+#new-tutorial #forms form #addition h2 {
+  margin: 0;
+}
+
+#new-tutorial #forms form #data #additive {
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  width: 100%;
+}
+
+#new-tutorial #forms form #data #additive input {
+  flex-grow: 1;
+}
+
+#new-tutorial button {
+  width: 7.25em;
+}
+
+@media (max-width: 670px) {
+  #new-tutorial h1 {
+    font-size: 1.5em;
+  }
+
+  #new-tutorial #forms form h2 {
+    font-size: 1em;
+  }
+}

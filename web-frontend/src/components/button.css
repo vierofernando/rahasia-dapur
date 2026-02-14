@@ -1,0 +1,27 @@
+button {
+  padding: 0.5em 1.25em;
+  background-color: #ffb3c7;
+  font-size: 1em;
+  border: 2px dashed black;
+  border-radius: 8px;
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #ff8ba9;
+}
+
+button:focus {
+  outline-width: 0;
+}
+
+button.danger {
+  background-color: #ff5858;
+}
+
+button.danger:hover {
+  background-color: #c23838;
+}

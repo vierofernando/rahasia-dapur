@@ -1,0 +1,14 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#filtered {
+  width: 100%;
+}
+
+#filtered h1 {
+  user-select: none;
+}

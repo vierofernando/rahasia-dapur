@@ -1,0 +1,43 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+}
+
+#edit-profile {
+  background-color: #fff2d5;
+  padding: 2em;
+  border: 2px dashed black;
+  border-radius: 8px;
+}
+
+#edit-profile h1 {
+  font-family: 'Homemade Apple';
+  font-size: 2em;
+  margin-top: -0.25em;
+  color: #ef3240;
+  user-select: none;
+}
+
+#edit-profile #data {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+#edit-profile button {
+  margin-left: auto;
+}
+
+@media (max-width: 500px) {
+  #edit-profile h1 {
+    font-size: 1.5em;
+  }
+}

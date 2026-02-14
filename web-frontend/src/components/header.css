@@ -1,0 +1,59 @@
+header {
+  background-color: #b0ccff;
+  width: 100vw;
+  height: 3.5em;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px dashed black;
+}
+
+nav {
+  padding: 0 10vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+nav a {
+  color: black;
+  user-select: none;
+  text-decoration: none;
+}
+
+nav #home {
+  font-family: 'Homemade Apple';
+  font-size: 1.5em;
+}
+
+nav #links {
+  display: flex;
+  align-items: center;
+  font-size: 1em;
+  gap: 2em;
+}
+
+nav #profile-corner {
+  width: 2em;
+  height: 2em;
+  display: flex;
+}
+
+nav #profile-corner img {
+  border-radius: 50%;
+  background-color: white;
+  border: 2px dashed black;
+  cursor: pointer;
+  width: 2em;
+  height: 2em;
+}
+
+nav #links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  nav {
+    padding: 0 5vw;
+  }
+}

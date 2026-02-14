@@ -1,0 +1,91 @@
+#profile {
+  margin-top: 2em;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  width: calc(100% - 2em - 2em);
+  background-color: #fff2d5;
+  padding: 2em;
+  border: 2px dashed black;
+  border-radius: 8px;
+}
+
+#profile #overview {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.5em;
+}
+
+#profile #overview img {
+  border-radius: 50%;
+  background-color: white;
+  border: 2px dashed black;
+  cursor: pointer;
+  width: 6em;
+  height: 6em;
+}
+
+#profile #overview #info {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 1.5em - 6em - 2em);
+}
+
+#profile #overview #info h1,
+#profile #overview #info p {
+  margin: 0;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#profile #controls {
+  margin-bottom: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+}
+
+#filtered {
+  width: 100%;
+}
+
+#filtered #header {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  margin: 1.5em 0;
+}
+
+#filtered #header h1 {
+  user-select: none;
+  margin: 0;
+}
+
+@media (max-width: 1070px) {
+  #profile {
+    grid-template-columns: 1fr;
+    gap: 2em;
+  }
+
+  #profile #overview {
+    min-width: 0;
+  }
+
+  #profile #controls {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 530px) {
+  #profile #controls {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #profile #controls button {
+    width: 100%;
+  }
+}

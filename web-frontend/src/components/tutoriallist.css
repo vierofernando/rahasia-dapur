@@ -1,0 +1,7 @@
+section#tutorials {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+  gap: 1em;
+  margin-bottom: 2em;
+}

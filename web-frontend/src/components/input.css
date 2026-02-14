@@ -1,0 +1,26 @@
+input {
+  background-color: #ecdfc3;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1em;
+  padding: 0.25em 0.5em;
+  border: 2px dashed black;
+  border-radius: 6px;
+}
+
+input:focus {
+  outline-width: 0;
+}
+
+::-webkit-input-placeholder {
+  font-style: italic;
+}
+
+:-moz-placeholder {
+  font-style: italic;
+}
+::-moz-placeholder {
+  font-style: italic;
+}
+:-ms-input-placeholder {
+  font-style: italic;
+}
